@@ -1,0 +1,1 @@
+{"name":"sudoku-studio","version":"1.0.0","description":"Sudoku with a generator, daily puzzle and explained hints","license":"MIT","scripts":{"test":"node tests/run.js"}}
